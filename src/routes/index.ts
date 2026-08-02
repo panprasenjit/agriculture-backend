@@ -1,0 +1,13 @@
+import { Router } from "express";
+
+import authRoutes from "./auth.routes";
+import bannerRoutes from "./banner.routes";
+import productRoutes from "./product.routes";
+
+const router = Router();
+
+router.use("/auth", authRoutes);
+router.use("/banner", bannerRoutes);
+router.use("/products", productRoutes);
+
+export default router;
